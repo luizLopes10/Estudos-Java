@@ -49,9 +49,9 @@ public class Agenda {
 
     public static void main(String[] args) {
         Agenda agenda = new Agenda();
-        agenda.adicionarContato(new Contato("Luiz", "(83) 98148-8820"));
-        agenda.adicionarContato(new Contato("Felipe", "(83) 98765-1235"));
-        agenda.adicionarContato(new Contato("Rita", "(83) 98722-1457"));
+        agenda.adicionarContato(new Contato("Luiz", "(83) 90000-8150"));
+        agenda.adicionarContato(new Contato("Felipe", "(80) 91241-1235"));
+        agenda.adicionarContato(new Contato("Rita", "(87) 91111-0000"));
         agenda.listarContato();
 
         System.out.println();
