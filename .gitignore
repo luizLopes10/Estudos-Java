@@ -1,0 +1,25 @@
+
+# Arquivos compilados do Java
+*.class
+
+# Diretorios de compilacao
+Class/
+bin/
+out/
+target/
+build/
+
+# Configuracoes locais
+.vscode/
+.idea/
+
+# Arquivos de log
+*.log
+
+# Variaveis de ambiente
+.env
+.env.*
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

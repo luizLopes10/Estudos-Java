@@ -1,0 +1,17 @@
+package Poo;
+import java.util.Scanner;
+
+public class Exercicio12 {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Insira um número para a tabuada: ");
+        int n = sc.nextInt();
+
+        for(int i = 1; i < 11; i++){
+            System.out.println(n + " x " + i + " = " + (n*i));
+        }
+        sc.close();
+    }
+    
+}
